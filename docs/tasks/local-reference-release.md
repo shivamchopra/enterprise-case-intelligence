@@ -1,6 +1,8 @@
 # Prepare the first versioned local release
 
-The first release is a local reference application for synthetic case work. A reviewer should be able to start from one tagged commit, run the browser walkthrough, verify a closure receipt and reproduce the paired-file recovery rehearsal. The candidate tag is `v0.1.0`. No tag or GitHub release is created by this task.
+**Status: completed for `v0.1.0`.** The owner created the annotated tag and published the [GitHub release](https://github.com/shivamchopra/enterprise-case-intelligence/releases/tag/v0.1.0) at commit [`927fe57d`](https://github.com/shivamchopra/enterprise-case-intelligence/commit/927fe57d602eaedebb3f9d327f772d8570553b6c). This task records the evidence and operating limits for the local reference release; it does not authorize hosted deployment or billing changes.
+
+The first release is a local reference application for synthetic case work. A reviewer can start from the tagged commit, run the browser walkthrough, verify a closure receipt and reproduce the paired-file recovery rehearsal. The tag and GitHub release were created by the repository owner after the checks in this document.
 
 ## Release boundary
 
@@ -18,7 +20,7 @@ The following evidence is available before the final tag decision.
 | --- | --- | --- |
 | Local browser and intake walkthrough | The browser workflow passed all 81 Chromium tests on the previously verified application baseline. A clean-checkout walkthrough followed one synthetic case from creation through High priority, In review and Closed. The brief citations opened the case and closing history entry. Two intake pulls produced one receipt followed by zero new receipts at checkpoint `"1"`. PRs #71–#74 changed documentation and tests only. | Repeat the exact walkthrough from the final selected commit and record its CLI output before tagging. |
 | Recovery behavior | The targeted receipt-store and protected-session recovery tests ran against the previously verified application baseline. | 38 passed on that baseline. Repeat the full recovery rehearsal from [the local restore procedure](../usage/local-restore-rehearsal.md) at the final selected commit. |
-| Full repository gates | PR #73's CI run 147 and PR #74's CI run 149 passed build-and-test, the published browser workflow, CodeQL and the language analysis jobs. The runs included formatting, EF model checks, synthetic evaluations, packaging and the dependency audit. | Complete on the reviewed head. Repeat the release commands below from the exact commit selected for tagging. |
+| Full repository gates | PR #73's CI run 147, PR #74's CI run 149 and PR #75's CI run 151 passed build-and-test, the published browser workflow, CodeQL and the language analysis jobs. The runs included formatting, EF model checks, synthetic evaluations, packaging and the dependency audit. | Complete on the reviewed head. Repeat the release commands below from the exact commit selected for tagging. |
 | Public documentation | The flagship README, architecture overview, roadmap and profile Featured Project describe the same local workflow and pending hosted review. PRs #73 and #74 link the remaining private identity checks, redacted evidence procedure and release evidence. | Complete after PR #70, profile PR #4 and PRs #73–#74 merged. |
 
 ## Release commands
@@ -50,7 +52,7 @@ Install Chromium for the browser job when it is absent, then run the browser fil
 
 ## Tag and release record
 
-After the checks above are recorded, the repository owner can create the annotated tag and GitHub release.
+The repository owner created the annotated tag and GitHub release after recording the checks above. The commands used were:
 
 ```sh
 git tag -a v0.1.0 -m "Enterprise Case Intelligence v0.1.0"

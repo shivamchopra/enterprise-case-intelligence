@@ -191,7 +191,7 @@ The full suite includes Chromium tests. A backend-only run can use `--filter 'Ca
 
 ## Roadmap
 
-The next milestone is a tagged local release that a reviewer can run from a fresh checkout. The [release checklist](docs/tasks/local-reference-release.md) records its evidence and owner action. The project roadmap tracks the remaining release work, the conditions for a $0 hosted review and the product ideas that still need a concrete use case. [Project roadmap](docs/roadmap.md)
+The first tagged local reference release is [v0.1.0](https://github.com/shivamchopra/enterprise-case-intelligence/releases/tag/v0.1.0). It is local, synthetic and single-process. The next milestone is invited-review preparation: complete the remaining private Entra checks and exercise the five-client workload against a published build when the private environment is available. The [release checklist](docs/tasks/local-reference-release.md) records the release evidence and operating limits. The project roadmap tracks the invited-review work, the conditions for a $0 hosted review and the product ideas that still need a concrete use case. [Project roadmap](docs/roadmap.md)
 
 ## Security and Privacy
 
