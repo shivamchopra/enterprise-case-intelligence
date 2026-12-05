@@ -1,6 +1,6 @@
 # Project roadmap and priority assessment
 
-The next release is a **local reference application**. A reviewer should be able to clone a tagged version, complete one synthetic case, verify the resulting records and reproduce the documented recovery procedure. An **invited hosted review** has its own acceptance criteria and depends on sustainable $0 out-of-pocket hosting. The local release can proceed while cloud eligibility is unresolved.
+The current release is the **v0.1.0 local reference application**. A reviewer can clone the tagged version, complete one synthetic case, verify the resulting records and reproduce the documented recovery procedure. An **invited hosted review** has its own acceptance criteria and depends on sustainable $0 out-of-pocket hosting. The local release is complete while cloud eligibility remains unresolved.
 
 ## Current local delivery
 
@@ -13,9 +13,9 @@ The next release is a **local reference application**. A reviewer should be able
 
 ## Ordered direction
 
-### 1. Finish the local reference release
+### 1. Local reference release — complete
 
-A clean-checkout rehearsal on [`871c6bd`](https://github.com/shivamchopra/enterprise-case-intelligence/commit/871c6bd) passed in Chromium using SDK 10.0.404. The closing history entry, brief and receipt agreed on the closure time. The second pull added zero receipts and kept checkpoint `"1"`. Repeat this check and the restore rehearsal on the commit chosen for the tag.
+The owner published [v0.1.0](https://github.com/shivamchopra/enterprise-case-intelligence/releases/tag/v0.1.0) at [`927fe57d`](https://github.com/shivamchopra/enterprise-case-intelligence/commit/927fe57d602eaedebb3f9d327f772d8570553b6c). A clean-checkout rehearsal on [`871c6bd`](https://github.com/shivamchopra/enterprise-case-intelligence/commit/871c6bd) passed in Chromium using SDK 10.0.404. The closing history entry, brief and receipt agreed on the closure time. The second pull added zero receipts and kept checkpoint `"1"`. The release checklist records the evidence and operating limits for the tagged reference.
 
 | Work in order | Done when |
 | --- | --- |
